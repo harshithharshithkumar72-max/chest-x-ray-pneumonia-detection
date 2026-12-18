@@ -1,0 +1,6 @@
+{
+  "name": "PulmoNet",
+  "description": "Clinical chest X-ray pneumonia detection and thoracic radiograph analysis workbench powered by convolutional vision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
